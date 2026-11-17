@@ -50,12 +50,14 @@ Collaborating with leading organizations, research communities, and data custodi
 | [**docker-base**](https://github.com/DataArtifex/docker-base) ⚡ | Core base Docker image with system utilities and Python environment |
 | [**docker-n8n**](https://github.com/DataArtifex/docker-n8n) ⚡ | Production-ready Docker stack for n8n with task runner and QSV toolkit |
 | [**docker-qsv**](https://github.com/DataArtifex/docker-qsv) ⚡ | Multi-architecture Docker distribution of the QSV tabular data wrangling toolkit |
+| [**fairschema-toolkit**](https://github.com/DataArtifex/fairschema-toolkit) ⚡ | Working with FAIR Data JSON Schemas and annotations          |
 | [**nada-toolkit**](https://github.com/DataArtifex/nada-toolkit) ⚡ | NADA (World Bank) catalogs harvester                         |
 | [**rdf-toolkit**](https://github.com/DataArtifex/rdf-toolkit) ⚡ | Core engine for RDF and Semantic Metadata                    |
 | **Beta / Prototypes**                                        | _Functional for early adopters_                              |
 | [**ckan-toolkit**](https://github.com/DataArtifex/ckan-toolkit) ⚡ | CKAN catalog harvesting and exploration                      |
 | [**dartfx-fairproxy-api**](https://github.com/DataArtifex/dartfx-fairproxy-api) ⚡ | FAIR metadata proxy APIs                                     |
 | [**dcat-toolkit**](https://github.com/DataArtifex/dcat-toolkit) ⚡ | Support and utilities for DCAT                               |
+| [**fairschema-editor**](https://github.com/DataArtifex/fairschema-editor) ⚡ | Interactive web editor and API service for FAIR Data JSON Schemas |
 | [**mtnards-toolkit**](https://github.com/DataArtifex/mtnards-toolkit) ⚡ | Integration with MTNA Rich Data Services platform            |
 | [**postman-api**](https://github.com/DataArtifex/postman-api) ⚡ | Python client for Postman API integration                    |
 | [**postman-toolkit**](https://github.com/DataArtifex/postman-toolkit) ⚡ | Postman FAIR collection generation and utilities             |
