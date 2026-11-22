@@ -54,8 +54,11 @@ Collaborating with leading organizations, research communities, and data custodi
 | [**nada-toolkit**](https://github.com/DataArtifex/nada-toolkit) ⚡ | NADA (World Bank) catalogs harvester                         |
 | [**rdf-toolkit**](https://github.com/DataArtifex/rdf-toolkit) ⚡ | Core engine for RDF and Semantic Metadata                    |
 | **Beta / Prototypes**                                        | _Functional for early adopters_                              |
+| [**cdif-toolkit**](https://github.com/DataArtifex/cdif-toolkit) ⚡ | Support and utilities for Cross-Domain Interoperability Framework (CDIF) |
 | [**ckan-toolkit**](https://github.com/DataArtifex/ckan-toolkit) ⚡ | CKAN catalog harvesting and exploration                      |
+| [**croissant-toolkit**](https://github.com/DataArtifex/croissant-toolkit) ⚡ | Support and utilities for MLCommons Croissant metadata and datasets |
 | [**dartfx-fairproxy-api**](https://github.com/DataArtifex/dartfx-fairproxy-api) ⚡ | FAIR metadata proxy APIs                                     |
+| [**dartfx-workspace-api**](https://github.com/DataArtifex/dartfx-workspace-api) ⚡ | FAIR data workspace API and web client                       |
 | [**dcat-toolkit**](https://github.com/DataArtifex/dcat-toolkit) ⚡ | Support and utilities for DCAT                               |
 | [**fairschema-editor**](https://github.com/DataArtifex/fairschema-editor) ⚡ | Interactive web editor and API service for FAIR Data JSON Schemas |
 | [**mtnards-toolkit**](https://github.com/DataArtifex/mtnards-toolkit) ⚡ | Integration with MTNA Rich Data Services platform            |
