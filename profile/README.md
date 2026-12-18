@@ -45,7 +45,7 @@ Collaborating with leading organizations, research communities, and data custodi
 | 🚀[**ddi-toolkit**](https://github.com/DataArtifex/ddi-toolkit) ⚡ | Support and utilities for DDI-CDI, DDI-L, and DDI-Codebook   |
 | [**dartfx-n8n-nodes-qsv**](https://github.com/DataArtifex/dartfx-n8n-nodes-qsv) ⚡ | n8n community nodes for datHere QSV tabular data wrangling   |
 | [**dartfx-unf**](https://github.com/DataArtifex/dartfx-unf) | Universal Numeric Fingerprint (UNF) for data hashing         |
-| [**dataverse-toolkit**](https://github.com/DataArtifex/dataverse-toolkit) | Dataverse catalog harvesting and exploration                 |
+| [**dataverse-toolkit**](https://github.com/DataArtifex/dataverse-toolkit) ⚡ | Dataverse catalog harvesting and exploration                 |
 | [**docker-api-base**](https://github.com/DataArtifex/docker-api-base) ⚡ | Base Docker image for FastAPI and Uvicorn services           |
 | [**docker-base**](https://github.com/DataArtifex/docker-base) ⚡ | Core base Docker image with system utilities and Python environment |
 | [**docker-n8n**](https://github.com/DataArtifex/docker-n8n) ⚡ | Production-ready Docker stack for n8n with task runner and QSV toolkit |
@@ -61,7 +61,7 @@ Collaborating with leading organizations, research communities, and data custodi
 | [**dartfx-fairproxy-api**](https://github.com/DataArtifex/dartfx-fairproxy-api) ⚡ | FAIR metadata proxy APIs                                     |
 | [**dartfx-workspace-api**](https://github.com/DataArtifex/dartfx-workspace-api) ⚡ | FAIR data workspace API and web client                       |
 | [**dcat-toolkit**](https://github.com/DataArtifex/dcat-toolkit) ⚡ | Support and utilities for DCAT                               |
-| [**fairschema-editor**](https://github.com/DataArtifex/fairschema-editor) ⚡ | Interactive web editor and API service for FAIR Data JSON Schemas |
+| [**fairschema-editor**](https://github.com/DataArtifex/fairschema-editor) | Interactive web editor and API service for FAIR Data JSON Schemas |
 | [**mtnards-toolkit**](https://github.com/DataArtifex/mtnards-toolkit) | Integration with MTNA Rich Data Services platform            |
 | [**postman-api**](https://github.com/DataArtifex/postman-api) | Python client for Postman API integration                    |
 | [**postman-toolkit**](https://github.com/DataArtifex/postman-toolkit) | Postman FAIR collection generation and utilities             |
@@ -73,7 +73,7 @@ Collaborating with leading organizations, research communities, and data custodi
 | [**dartfx-sdc**](https://github.com/DataArtifex/dartfx-sdc) | Statistical Disclosure Control (SDC) and privacy risk assessment |
 | [**dartfx-semanticdt**](https://github.com/DataArtifex/dartfx-semanticdt) | Semantic Data Types (SDT) modeling, validation, and documentation |
 | [**dartfx-synth**](https://github.com/DataArtifex/dartfx-synth) | Synthetic data generation and privacy-preserving data synthesis |
-| [**dartfx-utils**](https://github.com/DataArtifex/dartfx-utils) | Collection of utilities and shared resources                 |
+| [**dartfx-utils**](https://github.com/DataArtifex/dartfx-utils) ⚡ | Collection of utilities and shared resources                 |
 | [**dartfx-workspace**](https://github.com/DataArtifex/dartfx-workspace) ⚡ | FAIR data workspace management                               |
 | [**fair-data-machine**](https://github.com/DataArtifex/fair-data-machine) 💀 | A Docker image for data FAIRification tools and software     |
 | [**uscensus-toolkit**](https://github.com/DataArtifex/uscensus-toolkit) | Integration with US Census Bureau API and data products      |
