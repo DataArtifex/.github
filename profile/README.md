@@ -55,7 +55,7 @@ Collaborating with leading organizations, research communities, and data custodi
 | [**rdf-toolkit**](https://github.com/DataArtifex/rdf-toolkit) ⚡ | Core engine for RDF and Semantic Metadata                    |
 | **Beta / Prototypes**                                        | _Functional for early adopters_                              |
 | [**cdif-toolkit**](https://github.com/DataArtifex/cdif-toolkit) ⚡ | Support and utilities for Cross-Domain Interoperability Framework (CDIF) |
-| [**ckan-toolkit**](https://github.com/DataArtifex/ckan-toolkit) | CKAN catalog harvesting and exploration                      |
+| [**ckan-toolkit**](https://github.com/DataArtifex/ckan-toolkit) ⚡ | CKAN catalog harvesting and exploration                      |
 | [**croissant-toolkit**](https://github.com/DataArtifex/croissant-toolkit) ⚡ | Support and utilities for MLCommons Croissant metadata and datasets |
 | [**crosswalk-toolkit**](https://github.com/DataArtifex/crosswalk-toolkit) ⚡ | Hub-and-spoke metadata crosswalk engine and compatibility diagnostics |
 | [**dartfx-fairproxy-api**](https://github.com/DataArtifex/dartfx-fairproxy-api) ⚡ | FAIR metadata proxy APIs                                     |
@@ -67,16 +67,16 @@ Collaborating with leading organizations, research communities, and data custodi
 | [**postman-toolkit**](https://github.com/DataArtifex/postman-toolkit) | Postman FAIR collection generation and utilities             |
 | [**qsv-toolkit**](https://github.com/DataArtifex/qsv-toolkit) ⚡ | Integration with datHere QSV data wrangling toolkit          |
 | [**socrata-toolkit**](https://github.com/DataArtifex/socrata-toolkit) ⚡ | Integration with Socrata (Data Insights) platform            |
-| [**usbls-toolkit**](https://github.com/DataArtifex/usbls-toolkit) 💀 | Harvesting and FAIRification of U.S. Bureau of Labor Statistics time series raw data |
+| [**usbls-toolkit**](https://github.com/DataArtifex/usbls-toolkit) ⚡ | Harvesting and FAIRification of U.S. Bureau of Labor Statistics time series raw data |
 | **Alpha / Experimental**                                     | _Research and development_                                   |
 | [**dartfx-cli**](https://github.com/DataArtifex/dartfx-cli) | Command line shell for Data Artifex tools and packages       |
 | [**dartfx-sdc**](https://github.com/DataArtifex/dartfx-sdc) | Statistical Disclosure Control (SDC) and privacy risk assessment |
 | [**dartfx-semanticdt**](https://github.com/DataArtifex/dartfx-semanticdt) | Semantic Data Types (SDT) modeling, validation, and documentation |
 | [**dartfx-synth**](https://github.com/DataArtifex/dartfx-synth) | Synthetic data generation and privacy-preserving data synthesis |
 | [**dartfx-utils**](https://github.com/DataArtifex/dartfx-utils) ⚡ | Collection of utilities and shared resources                 |
-| [**dartfx-workspace**](https://github.com/DataArtifex/dartfx-workspace) ⚡ | FAIR data workspace management                               |
+| [**dartfx-workspace**](https://github.com/DataArtifex/dartfx-workspace) | FAIR data workspace management                               |
 | [**fair-data-machine**](https://github.com/DataArtifex/fair-data-machine) 💀 | A Docker image for data FAIRification tools and software     |
-| [**uscensus-toolkit**](https://github.com/DataArtifex/uscensus-toolkit) | Integration with US Census Bureau API and data products      |
+| [**uscensus-toolkit**](https://github.com/DataArtifex/uscensus-toolkit) ⚡ | Integration with US Census Bureau API and data products      |
 
 <small>*(⚡ active in the last month · 💤 idle 3+ months · 💀 inactive 6+ months)*</small>
 
